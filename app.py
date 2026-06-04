@@ -139,7 +139,7 @@ with st.sidebar:
     with col2:
         st.link_button("🐙 Git", "https://github.com/yourusername", use_container_width=True)
     with col3:
-        st.link_button("💼 LI", "https://linkedin.com/in/yourprofile", use_container_width=True)
+        st.link_button("💼 LI", "https://www.linkedin.com/in/arushidwivedi05/", use_container_width=True)
 
     st.markdown("""
     <div style='font-family: Rajdhani, sans-serif; font-size: 0.7rem; color: #333;
